@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recomendador de músicas pelo significado da letra</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <h1>Recomendador de músicas <span>pelo significado da letra</span></h1>
+        <p class="mut">
+          Projeto de PLN · FURB 2026/2 · Bruno Cardoso
+        </p>
+      </header>
+
+      <section class="chat" aria-label="Chat de recomendação">
+        <div class="chat-top">
+          <div class="chat-title"><span class="dot"></span> Assistente de músicas</div>
+          <div class="modos" role="radiogroup" aria-label="Modo do chatbot">
+            <button class="modo" role="radio" data-modo="ollama">Ollama local</button>
+            <button class="modo" role="radio" data-modo="api">API (Gemini)</button>
+            <button class="modo" role="radio" data-modo="semllm">Sem LLM</button>
+          </div>
+          <button class="ghost" id="cnova" title="Nova conversa">↺ Nova conversa</button>
+        </div>
+        <p class="nota mut" id="modo-nota"></p>
+        <div class="chave" id="c-api" hidden>
+          <label for="api-chave">Chave da API</label>
+          <input id="api-chave" type="password" autocomplete="off" placeholder="Cole sua chave aqui" />
+        </div>
+        <div id="msgs" role="log" aria-live="polite"></div>
+        <div class="entrada">
+          <input
+            id="cin"
+            type="text"
+            aria-label="Mensagem para o chatbot"
+            placeholder="Ex.: algo triste sobre saudade, em português"
+          />
+          <button class="enviar" id="cenv">Enviar</button>
+        </div>
+      </section>
+
+      <section class="ajuda">
+        <h2>Como usar</h2>
+        <ol>
+          <li>
+            Escolha o modo no topo do chat: <b>Ollama local</b> (com o Ollama aberto), <b>API</b> (cole sua chave) ou
+            <b>Sem LLM</b>.
+          </li>
+          <li>Descreva o que quer ouvir: um sentimento, um tema ou uma situação.</li>
+          <li>Continue a conversa: “mais”, “algo mais animado”, “parecida com a segunda”, “por que a primeira?”.</li>
+        </ol>
+        <p class="mut">A primeira mensagem baixa o modelo de embeddings, então precisa de internet. Exemplos:</p>
+        <div class="exemplos">
+          <button class="chip ex" data-q="saudade de um amor que acabou">saudade de um amor que acabou</button>
+          <button class="chip ex" data-q="música animada para treinar">música animada para treinar</button>
+          <button class="chip ex" data-q="fé e gratidão, gospel">fé e gratidão, gospel</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

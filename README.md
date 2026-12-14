@@ -112,3 +112,4 @@ Arquivo `dataset_musicas_preprocessado.json` (lista de objetos):
 | `preprocessamento.tokens_lematizados` | lista de strings | Tokens lematizados via spaCy, a partir do texto normalizado e sem stopwords         |
 
 
+   
