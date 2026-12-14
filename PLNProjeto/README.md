@@ -4,7 +4,7 @@ Trabalho de Processamento de Linguagem Natural — Ciência da Computação, FUR
 **Etapa Final (Unidade 4) — Mostra Virtual de PLN, Modalidade B (aplicação web).**
 Autor: Bruno Cardoso
 
-- **Página (GitHub Pages):** _inserir o link público aqui_
+- **Página (GitHub Pages):** https://brunocardoso2.github.io/PLN-2026/PLNProjeto/docs/
 
 ## 1. Visão geral
 
