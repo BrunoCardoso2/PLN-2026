@@ -29,17 +29,17 @@ Unidade_3/
 
 ## 1) Atividades realizadas
 
-| Tarefa | BoW | TF-IDF | Word2Vec | BERT |
-|---|:---:|:---:|:---:|:---:|
-| Clusterização + PCA e visualização | ✔ | ✔ | ✔ | ✔ |
-| Busca e recomendação | ✔ | ✔ | ✔ | ✔ |
-| Classificação | ✔ | ✔ | ✔ | ✔ |
+| Tarefa                             | BoW | TF-IDF | Word2Vec | BERT |
+| ---------------------------------- | :-: | :----: | :------: | :--: |
+| Clusterização + PCA e visualização |  ✔  |   ✔    |    ✔     |  ✔   |
+| Busca e recomendação               |  ✔  |   ✔    |    ✔     |  ✔   |
+| Classificação                      |  ✔  |   ✔    |    ✔     |  ✔   |
 
-| Tarefa | Situação |
-|---|---|
-| Análise de sentimento | (x) Foi realizada ( ) Não foi realizada |
+| Tarefa                               | Situação                                |
+| ------------------------------------ | --------------------------------------- |
+| Análise de sentimento                | (x) Foi realizada ( ) Não foi realizada |
 | Reconhecimento de Entidades Nomeadas | (x) Foi realizado ( ) Não foi realizado |
-| Extração de Relações | (x) Foi realizada ( ) Não foi realizada |
+| Extração de Relações                 | (x) Foi realizada ( ) Não foi realizada |
 
 A projeção 2D usou **TruncatedSVD** (variante do PCA para matrizes esparsas, sem centralização), não o `PCA` do scikit-learn. <!-- REVISAR: se o enunciado exigir PCA, trocar ou manter esta explicação -->
 
